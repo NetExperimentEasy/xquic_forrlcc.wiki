@@ -13,4 +13,4 @@ Welcome to the xquic_forrlcc wiki!
 ## Todo:
 - [ ] 精确的网络采样机制
 - [ ] pacing机制
-- [ ] 等待阿里对CUBIC，BBR算法的修正，并merge分支
+- [x] 等待阿里对CUBIC，BBR算法的修正，并merge分支
